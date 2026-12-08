@@ -81,7 +81,7 @@ while 1:
             pyautogui.keyDown('command')
             pyautogui.keyDown('option')
             pyautogui.press("e")
-            pyautogui.keyDown('option')
+            pyautogui.keyUp('option')
             pyautogui.keyUp('command')
             
         elif event_type == "home" and status == 1:
